@@ -75,17 +75,9 @@ const iconMap = {
   toolbox: IconTool,
   plus: IconSquareRoundedPlus,
   rotate: IconZoomScan,
-} as const;
-
-export type WorkspaceIconName = keyof typeof iconMap;
-
-type IconProps = {
-  name: string;
-  size?: number;
-  stroke?: number;
 };
 
-export function WorkspaceIcon({ name, size = 22, stroke = 2 }: IconProps) {
-  const Icon = iconMap[name as WorkspaceIconName] ?? IconSparkles;
+export function WorkspaceIcon({ name, size = 22, stroke = 2 }) {
+  const Icon = iconMap[name] ?? IconSparkles;
   return <Icon size={size} stroke={stroke} />;
 }

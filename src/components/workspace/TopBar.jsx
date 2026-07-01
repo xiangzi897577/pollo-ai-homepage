@@ -1,11 +1,7 @@
 import { useState } from "react";
 import { WorkspaceIcon } from "./Icon";
 
-type TopBarProps = {
-  onToggleSidebar: () => void;
-};
-
-export function TopBar({ onToggleSidebar }: TopBarProps) {
+export function TopBar({ onToggleSidebar }) {
   const [credits, setCredits] = useState(20);
 
   return (

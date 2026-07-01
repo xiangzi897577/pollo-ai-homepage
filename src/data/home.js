@@ -1,20 +1,4 @@
-import type {
-  FeatureItem,
-  FooterGroup,
-  GeneratorMode,
-  ModelCard,
-  NavItem,
-  StudioCard,
-  ToolItem,
-  ShowcaseCard,
-  WorkspaceFeature,
-  WorkspaceModel,
-  WorkspaceNavItem,
-  WorkspaceStudio,
-  WorkspaceTool,
-} from "../types/home";
-
-export const navItems: NavItem[] = [
+export const navItems = [
   {
     label: "Apps",
     href: "#apps",
@@ -52,7 +36,7 @@ export const navItems: NavItem[] = [
   { label: "Pricing", href: "#pricing" },
 ];
 
-export const studioCards: StudioCard[] = [
+export const studioCards = [
   {
     title: "Creative Studio",
     accent: "#ff4f8f",
@@ -70,7 +54,7 @@ export const studioCards: StudioCard[] = [
   },
 ];
 
-export const generatorModes: GeneratorMode[] = [
+export const generatorModes = [
   {
     title: "Pollo Agent",
     placeholder: "Share your vision or drop any assets/links, and let our AI handle the rest",
@@ -116,7 +100,7 @@ export const effects = [
   },
 ];
 
-export const popularTools: ToolItem[] = [
+export const popularTools = [
   { title: "Video Upscaler", category: "Video", icon: "sparkles" },
   { title: "Video Enhancer", category: "Video", icon: "wand" },
   { title: "Video Background Remover", category: "Video", icon: "layers" },
@@ -133,7 +117,7 @@ export const popularTools: ToolItem[] = [
   { title: "AI Background Changer", category: "Image", icon: "layers" },
 ];
 
-export const models: ModelCard[] = [
+export const models = [
   {
     name: "Seedance 2.0",
     tags: ["New", "50% OFF"],
@@ -199,7 +183,7 @@ export const models: ModelCard[] = [
   },
 ];
 
-export const features: FeatureItem[] = [
+export const features = [
   { title: "AI Video Generator", href: "#", image: "linear-gradient(135deg, #10131f, #5469ff, #ff719b)" },
   { title: "Text to Video AI", href: "#", image: "linear-gradient(135deg, #21182e, #a166ff, #ffc368)" },
   { title: "Image to Video AI", href: "#", image: "linear-gradient(135deg, #102235, #3db9ff, #f9d66b)" },
@@ -220,7 +204,7 @@ export const features: FeatureItem[] = [
   { title: "Denoise Video", href: "#", image: "linear-gradient(135deg, #101114, #585d6a, #e4ebff)" },
 ];
 
-export const footerGroups: FooterGroup[] = [
+export const footerGroups = [
   {
     title: "Creative Tools",
     links: [
@@ -272,7 +256,7 @@ export const footerGroups: FooterGroup[] = [
   },
 ];
 
-export const workspaceNav: WorkspaceNavItem[] = [
+export const workspaceNav = [
   { label: "Home", icon: "home", active: true },
   { label: "Create", icon: "sparkle" },
   { label: "Agent", icon: "headphones" },
@@ -288,13 +272,13 @@ export const workspaceNav: WorkspaceNavItem[] = [
   { label: "API", icon: "api" },
 ];
 
-export const workspaceStudios: WorkspaceStudio[] = [
+export const workspaceStudios = [
   { label: "Creative Studio", icon: "palette", active: true },
   { label: "Marketing Studio", icon: "megaphone" },
   { label: "Commerce Studio", icon: "bag" },
 ];
 
-export const showcaseCards: ShowcaseCard[] = [
+export const showcaseCards = [
   {
     title: "GPT Image 2",
     large: true,
@@ -324,7 +308,7 @@ export const showcaseCards: ShowcaseCard[] = [
   },
 ];
 
-export const workspaceTools: WorkspaceTool[] = [
+export const workspaceTools = [
   { title: "Video Upscaler", icon: "badge-hd" },
   { title: "Video Enhancer", icon: "sparkle" },
   { title: "Video Background Remover", icon: "crop" },
@@ -336,7 +320,7 @@ export const workspaceTools: WorkspaceTool[] = [
   { title: "Background Remover", icon: "erase" },
 ];
 
-export const workspaceModels: WorkspaceModel[] = [
+export const workspaceModels = [
   {
     name: "Seedance 2.0",
     logo: "seedance",
@@ -387,7 +371,7 @@ export const workspaceModels: WorkspaceModel[] = [
   },
 ];
 
-export const workspaceFeatures: WorkspaceFeature[] = [
+export const workspaceFeatures = [
   {
     title: "AI Video Generator",
     image: "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=460&q=70",

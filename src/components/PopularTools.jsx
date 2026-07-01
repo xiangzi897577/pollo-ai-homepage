@@ -10,11 +10,9 @@ import {
   StretchHorizontal,
   WandSparkles,
 } from "lucide-react";
-import type { ComponentType } from "react";
 import { popularTools } from "../data/home";
-import type { ToolIcon } from "../types/home";
 
-const icons: Record<ToolIcon, ComponentType<{ size?: number; strokeWidth?: number }>> = {
+const icons = {
   sparkles: Sparkles,
   wand: WandSparkles,
   layers: Layers,

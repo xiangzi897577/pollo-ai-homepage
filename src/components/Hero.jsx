@@ -1,5 +1,4 @@
 import { ArrowRight, Bot, Clapperboard, Image, Megaphone, ShoppingBag } from "lucide-react";
-import type { CSSProperties } from "react";
 import { studioCards } from "../data/home";
 
 const studioIcons = [Clapperboard, Megaphone, ShoppingBag];
@@ -29,7 +28,7 @@ export function Hero() {
                 className="studio-card"
                 href="#agent"
                 key={studio.title}
-                style={{ "--accent": studio.accent, "--studio-image": studio.image } as CSSProperties}
+                style={{ "--accent": studio.accent, "--studio-image": studio.image }}
               >
                 <span className="studio-art">
                   <span className="studio-symbol">
